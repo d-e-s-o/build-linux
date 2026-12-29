@@ -51,7 +51,7 @@ jobs:
           MODULES: ${{ matrix.modules }}
           PATCHES: ${{ matrix.patches != '' }}
         run: test/verify.sh
-      - uses: d-e-s-o/vmsh@97a60f204af905b1c19d45226174cb94dec61e27
+      - uses: d-e-s-o/vmsh@7ad325b0b27812b88a3111cbc25ca818f902ed19
       - name: Boot kernel
         timeout-minutes: 10
         env:
